@@ -6,6 +6,11 @@
 
 @custom-variant dark (&:is(.dark *));
 
+* {
+  cursor: none;
+}
+
+
 @theme {
   /* Shadcn/UI colors - Dark Theme */
   --color-background: #000000;
